@@ -1,0 +1,14 @@
+{
+  "version": "1.0.2",
+  "pc": {
+    "version": "1.0.2",
+    "package": "https://cdn.jsdelivr.net/gh/Dekeli-cc/delicious-updates@main/Delicious-setup-1.0.2.zip",
+    "releaseNotes": "桌面端更新"
+  },
+  "android": {
+    "version": "1.0.2",
+    "package": "https://cdn.jsdelivr.net/gh/Dekeli-cc/delicious-updates@main/Delicious-1.0.2.apk",
+    "releaseNotes": "安卓套壳端更新",
+    "minVersion": "1.0.0"
+  }
+}
