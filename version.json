@@ -1,14 +1,14 @@
 {
-  "version": "1.0.2",
+  "version": "0.1.0",
   "pc": {
-    "version": "1.0.2",
-    "package": "https://cdn.jsdelivr.net/gh/Dekeli-cc/delicious-updates@main/Delicious-setup-1.0.2.zip",
-    "releaseNotes": "桌面端更新"
+    "version": "0.1.0",
+    "package": "https://cdn.jsdelivr.net/gh/Dekeli-cc/delicious-updates@main/Delicious-setup-0.1.0-beta.zip",
+    "releaseNotes": "桌面端更新（左竖栏布局 + 本地登录保存）"
   },
   "android": {
-    "version": "1.0.2",
-    "package": "https://cdn.jsdelivr.net/gh/Dekeli-cc/delicious-updates@main/Delicious-1.0.2.apk",
-    "releaseNotes": "安卓套壳端更新",
+    "version": "0.1.0",
+    "package": "https://cdn.jsdelivr.net/gh/Dekeli-cc/delicious-updates@main/Delicious-0.1.0-beta.apk",
+    "releaseNotes": "安卓套壳端更新（主页/看板公告 + 版本对齐 0.1.0 beta）",
     "minVersion": "1.0.0"
   }
 }
